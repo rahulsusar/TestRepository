@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>learn.java25</groupId>
+  <artifactId>java25-learning</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+
+  <name>Java 25 Learning Projects</name>
+  <description>Hands-on multi-project curriculum covering Java concepts from basics through JDK 25</description>
+
+  <modules>
+    <module>01-basics</module>
+    <module>02-oop</module>
+    <module>03-interfaces-enums</module>
+    <module>04-strings-text</module>
+    <module>05-arrays-collections</module>
+    <module>06-generics</module>
+    <module>07-exceptions</module>
+    <module>08-io-nio</module>
+    <module>09-lambda-streams</module>
+    <module>10-optional-datetime</module>
+    <module>11-concurrency</module>
+    <module>12-modern-java</module>
+    <module>13-jpms-modules</module>
+    <module>14-java25-features</module>
+    <module>15-annotations-reflection</module>
+    <module>16-security-crypto</module>
+  </modules>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>25</maven.compiler.release>
+    <maven.compiler.parameters>true</maven.compiler.parameters>
+  </properties>
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>3.14.0</version>
+          <configuration>
+            <release>25</release>
+            <parameters>true</parameters>
+          </configuration>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-jar-plugin</artifactId>
+          <version>3.4.2</version>
+        </plugin>
+        <plugin>
+          <groupId>org.codehaus.mojo</groupId>
+          <artifactId>exec-maven-plugin</artifactId>
+          <version>3.5.0</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>
